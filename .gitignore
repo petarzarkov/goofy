@@ -1,0 +1,5 @@
+/target
+/www/pkg
+Cargo.lock
+*.wasm
+*.js.map
